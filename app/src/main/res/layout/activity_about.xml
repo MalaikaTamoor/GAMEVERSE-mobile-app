@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android=
+        "http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:gravity="center"
+
+        android:padding="24dp"
+
+        android:background="#0F172A">
+
+        <TextView
+
+            android:text="🎮 GAMEVERSE"
+
+            android:textSize="32sp"
+
+            android:textStyle="bold"
+
+            android:textColor="#FFFFFF"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"/>
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="GameVerse is a collection of mini Android games developed using Java and XML.
+
+Games Included:
+
+🎯 Tic Tac Toe
+✊ Rock Paper Scissors
+
+Features:
+• Score Tracking
+• Modern UI
+• Single Player
+• Multiplayer
+
+Version: 1.0"
+
+            android:textColor="#CBD5E1"
+
+            android:textSize="20sp"
+
+            android:layout_marginTop="40dp"/>
+
+        <Button
+
+            android:layout_width="250dp"
+
+            android:layout_height="60dp"
+
+            android:text="BACK"
+
+            android:onClick="onBackPressed"
+
+            android:layout_marginTop="40dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
